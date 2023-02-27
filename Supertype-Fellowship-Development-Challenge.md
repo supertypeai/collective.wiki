@@ -1,6 +1,15 @@
 ### [Supertype Fellowship's](https://fellowship.supertype.ai) Front End Development Challenge
 
-Please refer to the more general pages on this Wiki for creating and submitting your profile onto Collective. 
+Please refer to the home page [of this wiki](https://github.com/supertypeai/collective/wiki) for creating and submitting your profile onto Collective. 
+
+All of the instructions apply, with a small addition. In `/data/profiles/<your-name>.json`, your reviewer might add the following key-value pair:
+```    
+{
+    // your unique fellowship id and verification status
+    "supertype_fellowship_id": 44,
+    "supertype_proof_of_verification": false
+}
+```
 
 Below are some guidance specific to the Supertype Fellowship and it's Proof of Contribution process. 
 
