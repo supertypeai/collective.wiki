@@ -23,3 +23,51 @@ If you've been invited to create a Developer Profile, please follow the instruct
 If you are a member of Supertype Fellowship, you may be doing this as part of the Front End Development Challenge. If so, please follow [the instructions on the Wiki page](https://github.com/supertypeai/collective/wiki/Supertype-Fellowship-Development-Challenge) related to this section **after your PR has been merged**.
 
 We welcome contributions from all members of the Collective. If you want to improve Supertype Collective as a code contributor, please do not do so under a PR from a `profile-`-prefixed branch. Follow the Wiki entry on improving Collective as a contributor on instructions to do so. 
+
+
+### Building Blocks 
+Supertype Collective comes with a set of React components that can be used to build your profile. We call them "blocks". They are built with Tailwind CSS and are available in the `blocks` directory.
+
+Below is a complete example. You can see the output of these blocks on Supertype's co-founder [Samuel Chan](https://collective.supertype.ai/p/samuel)'s Developer Profile using these pre-made blocks:
+
+```js
+import me from '@/data/profiles/<your-name>.json'
+
+export async function getStaticProps() {
+    ...
+    return {
+        props: {
+            data: me
+        },
+    }
+}
+
+const MyStack = () => {
+    return (
+        <Stack>
+            <StackSection sectionName="AI &#38; Data">
+                <IconRow tags={['pytorch', 'r', 'sql']} />
+                <IconRow tags={['numpy', 'pandas', 'sklearn']} />
+                <IconRow tags={['tidyverse', 'jupyter', 'selenium']} />
+            </StackSection>
+            ...
+        </Stack>
+    )
+}
+
+const Profile = ({ data }) => {    
+    return (
+        <Mainframe data={data}>
+            <Toprow />
+            <Body stack={<MyStack />} affiliations={<Affiliations />} />
+        </Mainframe>
+    )
+}
+```
+
+You should never need to directly edit anything in the `blocks` directory, and focus on using these recycable components to build your profile. In practice, this means most of your whole changes are to the `<MyStack />` component and to the `data/profiles/<your-name>.json` file. This makes your Pull Request (PR) more focused, which ease the review process. 
+
+All pull requests starting with a branch name `profile-<your-name>` will be assumed to only contain changes to:
+- `data/profiles/<your-name>.json`
+- `pages/p/<your-name>.js`
+
