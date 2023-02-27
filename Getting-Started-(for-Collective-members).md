@@ -2,9 +2,9 @@
 If you've been invited to create a Developer Profile, please follow the instructions below.
 
 ### Creating a Developer Profile
-1. Create a new branch with the name `dev-<your-name>` where `<your-name>` is your name in lowercase, with hyphens instead of spaces. For example, `dev-john-doe`. This should correspond to the name of the file you will create in the `pages/p` directory and will be the slug for your profile page. Anyone will be able to see your profile page at `https://collective.supertype.ai/p/<your-name>`.
+1. Create a new branch with the name `profile-<your-name>` where `<your-name>` is your name in lowercase, with hyphens instead of spaces. For example, `profile-dwightsch`. This should correspond to the name of the file you will create in the `pages/p` directory and will be the slug for your profile page. Anyone will be able to see your profile page at `https://collective.supertype.ai/p/<your-name>`.
     - `<your-name>` must be unique. If your name is already taken, you can use your GitHub username instead. It should be 5 characters or more, and should not contain any special characters.
-    - Please note that the branch name should start with `dev-` and not `feature/` or `bugfix/` or any other prefix
+    - Please note that the branch name should start with `profile-` and not `feature-` or `bugfix-` or any other prefix
     - Use your real name. Do not use an offensive or inappropriate name. If you are not comfortable using your real name, you can use your GitHub username
 
 2. Create a new file in the `pages/p` directory with the name `<your-name>.js`. This is where you will write the code for your profile page. You can copy the contents of `pages/p/_template.js` (empty template) into your new file and start editing. You can also copy the contents of any other profile page in the `pages/p` directory and edit it to your liking.
