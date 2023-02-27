@@ -9,10 +9,17 @@ If you've been invited to create a Developer Profile, please follow the instruct
 
 2. Create a new file in the `pages/p` directory with the name `<your-name>.js`. This is where you will write the code for your profile page. You can copy the contents of `pages/p/_template.js` (empty template) into your new file and start editing. You can also copy the contents of any other profile page in the `pages/p` directory and edit it to your liking.
     - All the profile pages are written in React and use the [Tailwind CSS](https://tailwindcss.com/) framework. You can use any of the existing profile pages as a reference.
-    - You should ever only need to edit the profile component in your `<your-name>.js`. The `Layout` component is used to wrap the `Profile` component with the header and footer. You can use any of the existing profile pages as a reference.
+    - You should ever only need to edit the profile component in your `<your-name>.js`. The `Layout` component is used to wrap the `Profile` component with the header and footer. You can use any of the existing profile pages as a reference. Do not include any links in your Developer Profile as that is a violation of the terms of use (we don't want to turn this platform into a spammy linkfest with rampant sales links).
+    - All pull requests starting with a branch name `profile-<your-name>` will be assumed to only contain changes to:
+        - `data/profiles/<your-name>.json`
+        - `pages/p/<your-name>.js`
 
 3. The data for your profile page is stored in the `data/profiles` directory. Create a new file in this directory with the name `<your-name>.json`. This is where you will write the data for your profile page. You can copy the contents of `data/profiles/_template.json` (empty template) into your new file and start editing. You can use any of the existing profile data files as a reference.
+    - You may also be writing articles for your personal blog, or an organization. In that case, you can stream these articles into your Developer Profile by inserting the url of a WordPress site and the corresponding author id using the `wp_blog_root_url` and `wp_blog_author_id` key respectively. See `/data/profiles/samuel.json` for an example.
+
 
 4. Once you are done with your profile page, commit your changes and push them to GitHub. Then, create a pull request ("PR") to merge your branch into the `main` branch. Once your pull request is merged, your profile page will be live on the Collective website and accessible at `https://collective.supertype.ai/p/<your-name>`.
 
 If you are a member of Supertype Fellowship, you may be doing this as part of the Front End Development Challenge. If so, please follow [the instructions on the Wiki page](https://github.com/supertypeai/collective/wiki/Supertype-Fellowship-Development-Challenge) related to this section **after your PR has been merged**.
+
+We welcome contributions from all members of the Collective. If you want to improve Supertype Collective as a code contributor, please do not do so under a PR from a `profile-`-prefixed branch. Follow the Wiki entry on improving Collective as a contributor on instructions to do so. 
