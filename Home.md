@@ -16,6 +16,13 @@ The most common way of joining the [Collective](https://collective.supertype.ai)
 - By invitation from a member of the Collective
 - Email us at s@supertype.ai to have a quick 25-min chat so we'll know more about you and your interests
 
+## Instructions to create your Developer Profile
+
+Detailed Instructions are in [this section of the Wiki](https://github.com/supertypeai/collective/wiki/Getting-Started-(for-Collective-members)
+
+If you are new to working with Git, GitHub, React, or Frontend development in general, consider joining Supertype Fellowship with a Plus subscription for the Guided Onboarding (one-on-one coaching session with your Mentor). 
+
+***
 
 ### FAQ
 ## What is Supertype Fellowship?
