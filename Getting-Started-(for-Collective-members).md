@@ -7,12 +7,12 @@ If you've been invited to create a Developer Profile, please follow the instruct
     - Please note that the branch name should start with `profile-` and not `feature-` or `bugfix-` or any other prefix
     - Use your real name. Do not use an offensive or inappropriate name. If you are not comfortable using your real name, you can use your GitHub username
 
-2. Create a new file in the `pages/p` directory with the name `<your-name>.js`. This is where you will write the code for your profile page. You can copy the contents of `pages/p/_template.js` (empty template) into your new file and start editing. You can also copy the contents of any other profile page in the `pages/p` directory and edit it to your liking.
+2. Create a new file in the `src/pages/p` directory with the name `<your-name>.js`. This is where you will write the code for your profile page. You can copy the contents of `src/pages/p/_template.js` (empty template) into your new file and start editing. You can also copy the contents of any other profile page in the `src/pages/p` directory and edit it to your liking.
     - All the profile pages are written in React and use the [Tailwind CSS](https://tailwindcss.com/) framework. You can use any of the existing profile pages as a reference.
-    - You should ever only need to edit the profile component in your `<your-name>.js`. The `Layout` component is used to wrap the `Profile` component with the header and footer. You can use any of the existing profile pages as a reference. Do not include any links in your Developer Profile as that is a violation of the terms of use (we don't want to turn this platform into a spammy linkfest with rampant sales links).
+    - You should ever only need to edit the `<Profile>` component in `<your-name>.js`. The `Layout` component is used to wrap the `Profile` component with the header and footer. You can use any of the existing profile pages as a reference. Do not include any links in your Developer Profile as that is a violation of the terms of use (we don't want to turn this platform into a spammy linkfest with rampant sales links).
     - All pull requests starting with a branch name `profile-<your-name>` will be assumed to only contain changes to:
-        - `data/profiles/<your-name>.json`
-        - `pages/p/<your-name>.js`
+        - `src/data/profiles/<your-name>.json`
+        - `src/pages/p/<your-name>.js`
 
 3. The data for your profile page is stored in the `data/profiles` directory. Create a new file in this directory with the name `<your-name>.json`. This is where you will write the data for your profile page. You can copy the contents of `data/profiles/_template.json` (empty template) into your new file and start editing. You can use any of the existing profile data files as a reference.
     - You may also be writing articles for your personal blog, or an organization. In that case, you can stream these articles into your Developer Profile by inserting the url of a WordPress site and the corresponding author id using the `wp_blog_root_url` and `wp_blog_author_id` key respectively. See `/data/profiles/samuel.json` for an example.
