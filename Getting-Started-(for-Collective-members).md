@@ -9,7 +9,7 @@ If you've been invited to create a Developer Profile, please follow the instruct
 
 2. Create a new file in the `src/pages/p` directory with the name `<your-name>.js`. This is where you will write the code for your profile page. You can copy the contents of `src/pages/p/_template.js` (empty template) into your new file and start editing. You can also copy the contents of any other profile page in the `src/pages/p` directory and edit it to your liking.
     - All the profile pages are written in React and use the [Tailwind CSS](https://tailwindcss.com/) framework. You can use any of the existing profile pages as a reference.
-    - You should ever only need to edit the `<Profile>` component in `<your-name>.js`. The `Layout` component is used to wrap the `Profile` component with the header and footer. You can use any of the existing profile pages as a reference. Do not include any links in your Developer Profile as that is a violation of the terms of use (we don't want to turn this platform into a spammy linkfest with rampant sales links).
+    - You should ever only need to edit the `<Profile>` and `<MyStack>` component in `<your-name>.js`. The `Layout` component is used to wrap the `Profile` component with the header and footer. You can use any of the existing profile pages as a reference. Do not include any links in your Developer Profile as that is a violation of the terms of use (we don't want to turn this platform into a spammy linkfest with rampant sales links).
     - All pull requests starting with a branch name `profile-<your-name>` will be assumed to only contain changes to:
         - `src/data/profiles/<your-name>.json`
         - `src/pages/p/<your-name>.js`
