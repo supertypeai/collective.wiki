@@ -65,7 +65,7 @@ const Profile = ({ data }) => {
 }
 ```
 
-You should never need to directly edit anything in the `blocks` directory, and focus on using these recycable components to build your profile. In practice, this means most of your whole changes are to the `<MyStack />` component and to the `data/profiles/<your-name>.json` file. This makes your Pull Request (PR) more focused, which ease the review process. 
+You should never need to directly edit anything in the `blocks` directory, and focus on using these recycable components to build your profile. **In practice, this means most of your changes are to the `<MyStack />` component and to the `data/profiles/<your-name>.json` file. This makes your Pull Request (PR) more focused, which ease the review process.**
 
 All pull requests starting with a branch name `profile-<your-name>` will be assumed to only contain changes to:
 - `data/profiles/<your-name>.json`
