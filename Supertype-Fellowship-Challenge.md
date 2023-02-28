@@ -1,3 +1,5 @@
+> This Wiki page contains instructions specific to members of Supertype Fellowship. 
+
 ### [Supertype Fellowship's](https://fellowship.supertype.ai) Front End Development Challenge
 
 Please refer to the home page [of this wiki](https://github.com/supertypeai/collective/wiki) for creating and submitting your profile onto Collective. 
