@@ -22,6 +22,10 @@ Detailed Instructions are in [this section of the Wiki](https://github.com/super
 
 If you are new to working with Git, GitHub, React, or Frontend development in general, consider joining Supertype Fellowship with a Plus subscription for the Guided Onboarding (one-on-one coaching session with your Mentor). 
 
+## Supertype Fellowship Challenge 
+
+This repository is also the base for the Front End Development Challenge on Fellowship. Once your `profile-<your-name>` branch is merged, please log into Fellowship to submit your PR number as a Proof of Contribution. Detailed instruction are on the [dedicated section of this Wiki](https://github.com/supertypeai/collective/wiki/Supertype-Fellowship-Challenge)
+
 ***
 
 ### FAQ
