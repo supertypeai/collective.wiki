@@ -18,7 +18,7 @@ The most common way of joining the [Collective](https://collective.supertype.ai)
 
 ## Instructions to create your Developer Profile
 
-Detailed Instructions are in [this section of the Wiki](https://github.com/supertypeai/collective/wiki/Getting-Started-(for-Collective-members)
+Detailed Instructions are in [this section of the Wiki](https://github.com/supertypeai/collective/wiki/Getting-Started-(for-Collective-members)).
 
 If you are new to working with Git, GitHub, React, or Frontend development in general, consider joining Supertype Fellowship with a Plus subscription for the Guided Onboarding (one-on-one coaching session with your Mentor). 
 
@@ -26,7 +26,7 @@ If you are new to working with Git, GitHub, React, or Frontend development in ge
 
 ### FAQ
 ## What is Supertype Fellowship?
-[Supertype Fellowship](https://fellowship.supertype.ai) is a development program for aspiring analytics developers, data scientists and software engineers looking to build a fulfilling career in these domains. The program features a combination of expert mentoring, peer-to-peer learning, and plenty of self-directed learning from a collection of curated learning resources.
+[Supertype Fellowship](https://fellowship.supertype.ai) is a community of learners, educators, and open source developers who are interested in helping to shape industry-prepared developers by providing them with the opportunity to contribute to open source projects. The program features a combination of expert mentoring, peer-to-peer learning, and plenty of opportunity to help build real software being used by real people.
 
 <img src="https://github.com/onlyphantom/generations-frontend/raw/main/assets/supertype_fellowship_process.png" width="60%" align="left" style="margin-right:10%" />
 
