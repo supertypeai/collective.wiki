@@ -13,12 +13,13 @@ If you've been invited to create a Developer Profile, please follow the instruct
     - All pull requests starting with a branch name `profile-<your-name>` will be assumed to only contain changes to:
         - `src/data/profiles/<your-name>.json`
         - `src/pages/p/<your-name>.js`
+     - ✨ **Update 5th March '23**: You can now use the `generateStack()` function to generate your stacks directly from your json file. You can see [an example of this template](https://github.com/supertypeai/collective/blob/main/src/pages/p/_template_ext.js) and an example of the [corresponding json data](https://github.com/supertypeai/collective/blob/main/src/data/profiles/_template_ext.json). If you want more control over the ordering and layout, use the `_template.js` as your starting point; if you're doing this as part of the Supertype Fellowship challenge, use `_template.js` as your starting point. Otherwise, choose whichever works for you.
 
 3. The data for your profile page is stored in the `data/profiles` directory. Create a new file in this directory with the name `<your-name>.json`. This is where you will write the data for your profile page. You can copy the contents of `data/profiles/_template.json` (empty template) into your new file and start editing. You can use any of the existing profile data files as a reference.
     - You may also be writing articles for your personal blog, or an organization. In that case, you can stream these articles into your Developer Profile by inserting the url of a WordPress site and the corresponding author id using the `wp_blog_root_url` and `wp_blog_author_id` key respectively. See `/data/profiles/samuel.json` for an example.
+    - If you're using the `generateStack()` function, include `stack` in your JSON following [this example]((https://github.com/supertypeai/collective/blob/main/src/data/profiles/_template_ext.json). If you're building your stack out using the pre-made blocks, feel free to omit `stack` from your json file.
 
-
-4. Once you are done with your profile page, commit your changes and push them to GitHub. Then, create a pull request ("PR") to merge your branch into the `main` branch. Once your pull request is merged, your profile page will be live on the Collective website and accessible at `https://collective.supertype.ai/p/<your-name>`.
+4. Once you are done with your profile page, do a `yarn build` to make sure everything works. Commit your changes and push them to GitHub. Then, create a pull request ("PR") to merge your branch into the `main` branch. Once your pull request is merged, your profile page will be live on the Collective website and accessible at `https://collective.supertype.ai/p/<your-name>`.
 
 If you are a member of Supertype Fellowship, you may be doing this as part of the Front End Development Challenge. If so, please follow [the instructions on the Wiki page](https://github.com/supertypeai/collective/wiki/Supertype-Fellowship-Development-Challenge) related to this section **after your PR has been merged**.
 
